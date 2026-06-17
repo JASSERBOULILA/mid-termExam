@@ -48,6 +48,7 @@ nav ul {
 ul a {
   text-decoration:none;
   color : black;
+  gap:10px;
 }
 
 /* Hero Section */
@@ -63,12 +64,14 @@ ul a {
 
 .hero h1 {
   /* 6. Set the font size to roughly 25px using rem units (1 mark) */
+  font-size: 2.5rem;
   font-weight: 700;
 }
 
 .hero p {
   margin-top: 1rem;
   /* 7. Set the font size to roughly 20px using rem units (1 mark) */
+  font-size: 1.5rem;
 }
 
 /* Section Base */
@@ -84,6 +87,7 @@ section {
   margin-bottom: 2rem;
   /* 8. Make the heading text all uppercase (1 mark) */
   color: #1f2937;
+  text-transform: uppercase;
 }
 
 .card {
@@ -123,6 +127,13 @@ section {
 .contact-form input,
 .contact-form textarea {
   /* 10. Apply visual styles based on the form mockup provided (4 marks) */
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
 }
 
 .contact-form button {
