@@ -12,6 +12,9 @@ html {
 
 body {
   /* 2. Apply a custom web font (e.g., from a web font service) (2 marks) */
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
   color: #222;
   line-height: 1.6;
 }
@@ -42,11 +45,17 @@ nav ul {
 }
 
 /* 4. Style the navigation links: spacing, appearance, and various link states (2 marks) */
-
+ul a {
+  text-decoration:none;
+  color : black;
+}
 
 /* Hero Section */
 .hero {
   /* 5. Add a background image and center it within the element (2 marks) */
+  background-image:url("../assets/lee-campbell-DtDlVpy-vvQ-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
   color: white;
   text-align: center;
   padding: 6rem 2rem;
