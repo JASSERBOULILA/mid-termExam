@@ -7,7 +7,7 @@
 }
 
 html {
-  font-size: 62.5%; /* Helps simplify rem calculations */
+  font-size: 1rem; /* Helps simplify rem calculations */
 }
 
 body {
@@ -20,6 +20,9 @@ body {
 nav {
   /* 3. Make the nav bar stay fixed at the top when scrolling (2 marks) */
   background: white;
+  position: sticky;
+  scroll-behavior: smooth;
+  top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
