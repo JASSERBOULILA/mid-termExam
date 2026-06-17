@@ -91,6 +91,7 @@ section {
 }
 
 .card {
+  position: relative;
   background: #f9f9f9;
   padding: 2rem;
   border-radius: 8px;
@@ -99,6 +100,10 @@ section {
 
 .badge {
   /* 9. Position this element overlapping the top-right of the .card container (4 marks) */
+  position: absolute;
+  top: 1.5rem;
+  right: 1rem;  
+
   background: #e63946;
   color: white;
   padding: 0.25rem 0.75rem;
